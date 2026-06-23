@@ -1,0 +1,324 @@
+EX_12ppd__R_e              (R)-Propane-1,2-diol exchange
+EX_12ppd__S_e              (S)-Propane-1,2-diol exchange
+EX_14glucan_e              1,4-alpha-D-glucan exchange
+EX_15dap_e                 1,5-Diaminopentane exchange
+EX_23camp_e                2',3'-Cyclic AMP exchange
+EX_23ccmp_e                2',3'-Cyclic CMP exchange
+EX_23cgmp_e                2',3'-Cyclic GMP exchange
+EX_23cump_e                2',3'-Cyclic UMP exchange
+EX_23dappa_e               2,3-diaminopropionate exchange
+EX_26dap__M_e              Meso-2,6-Diaminoheptanedioate exchange
+EX_2ddglcn_e               2-Dehydro-3-deoxy-D-gluconate exchange
+EX_34dhpac_e               3,4-Dihydroxyphenylacetaldehyde exchange
+EX_3amp_e                  3'-AMP exchange
+EX_3cmp_e                  3'-cmp exchange
+EX_3gmp_e                  3'-GMP exchange
+EX_3hcinnm_e               3-hydroxycinnamic acid exchange
+EX_3hpp_e                  3-Hydroxypropanoate exchange
+EX_3hpppn_e                3-(3-hydroxy-phenyl)propionate exchange
+EX_3ump_e                  3'-UMP exchange
+EX_4abut_e                 4-Aminobutanoate exchange
+EX_4hoxpacd_e              4-Hydroxyphenylacetaldehyde exchange
+EX_5dglcn_e                5-Dehydro-D-gluconate exchange
+EX_5mtr_e                  5-Methylthio-D-ribose exchange
+EX_LalaDgluMdapDala_e      L-alanine-D-glutamate-meso-2,6-diaminoheptanedioate-D-alanine exchange
+EX_LalaDgluMdap_e          L-alanine-D-glutamate-meso-2,6-diaminoheptanedioate exchange
+EX_LalaDglu_e              L-alanine-D-glutamate exchange
+EX_LalaLglu_e              L-alanine-L-glutamate exchange
+EX_ac_e                    Acetate exchange
+EX_acac_e                  Acetoacetate exchange
+EX_acald_e                 Acetaldehyde exchange
+EX_acgal1p_e               N-Acetyl-D-galactosamine 1-phosphate exchange
+EX_acgal_e                 N-Acetyl-D-galactosamine exchange
+EX_acgam1p_e               N-Acetyl-D-glucosamine 1-phosphate exchange
+EX_acgam_e                 N-Acetyl-D-glucosamine exchange
+EX_acmana_e                N-Acetyl-D-mannosamine exchange
+EX_acmum_e                 N-Acetylmuramate exchange
+EX_acnam_e                 N-Acetylneuraminate exchange
+EX_acolipa_e               4-Amino-4-deoxy-L-arabinose modified core oligosaccharide lipid A exchange
+EX_acser_e                 O-Acetyl-L-serine exchange
+EX_ade_e                   Adenine exchange
+EX_adn_e                   Adenosine exchange
+EX_adocbl_e                Adenosylcobalamin exchange
+EX_ag_e                    Silver exchange
+EX_agm_e                   Agmatine exchange
+EX_akg_e                   2-Oxoglutarate exchange
+EX_ala_B_e                 Beta-Alanine exchange
+EX_ala__D_e                D-Alanine exchange
+EX_ala__L_e                L-Alanine exchange
+EX_alaala_e                D-Alanyl-D-alanine exchange
+EX_all__D_e                D-Allose exchange
+EX_alltn_e                 Allantoin exchange
+EX_amp_e                   AMP exchange
+EX_anhgm_e                 N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramic acid exchange
+EX_arab__L_e               L-Arabinose exchange
+EX_arbt_e                  Arbutin exchange
+EX_arbtn_e                 Aerobactin minus Fe3 exchange
+EX_arbtn_fe3_e             Aerobactin exchange
+EX_arg__L_e                L-Arginine exchange
+EX_ascb__L_e               L-Ascorbate exchange
+EX_asn__L_e                L-Asparagine exchange
+EX_aso3_e                  Arsenite exchange
+EX_asp__L_e                L-Aspartate exchange
+EX_btn_e                   Biotin exchange
+EX_but_e                   Butyrate (n-C4:0) exchange
+EX_butso3_e                Butanesulfonate exchange
+EX_ca2_e                   Calcium exchange
+EX_cbi_e                   Cobinamide exchange
+EX_cbl1_e                  Cob(I)alamin exchange
+EX_cd2_e                   Cadmium exchange
+EX_cgly_e                  Cys-Gly exchange
+EX_chol_e                  Choline exchange
+EX_chtbs_e                 Chitobiose exchange
+EX_cit_e                   Citrate exchange
+EX_cl_e                    Chloride exchange
+EX_cm_e                    Chloramphenicol exchange
+EX_cmp_e                   CMP exchange
+EX_co2_e                   CO2 exchange
+EX_cobalt2_e               Co2+ exchange
+EX_colipa_e                Core oligosaccharide lipid A exchange
+EX_colipap_e               Core oligosaccharide lipid A diphosphate exchange
+EX_cpgn_e                  Coprogen exchange
+EX_cpgn_un_e               Coprogen unloaded (no Fe(III)) exchange
+EX_crn__D_e                D-carnitine exchange
+EX_crn_e                   L-Carnitine exchange
+EX_csn_e                   Cytosine exchange
+EX_cu2_e                   Cu2+ exchange
+EX_cu_e                    Cu+ exchange
+EX_cyan_e                  Hydrogen cyanide exchange
+EX_cynt_e                  Cyanate exchange
+EX_cys__D_e                D-Cysteine exchange
+EX_cys__L_e                L-Cysteine exchange
+EX_cytd_e                  Cytidine exchange
+EX_dad_2_e                 Deoxyadenosine exchange
+EX_damp_e                  DAMP exchange
+EX_dca_e                   Decanoate (n-C10:0) exchange
+EX_dcmp_e                  DCMP exchange
+EX_dcyt_e                  Deoxycytidine exchange
+EX_ddca_e                  Dodecanoate (n-C12:0) exchange
+EX_dgmp_e                  DGMP exchange
+EX_dgsn_e                  Deoxyguanosine exchange
+EX_dha_e                   Dihydroxyacetone exchange
+EX_dimp_e                  DIMP exchange
+EX_din_e                   Deoxyinosine exchange
+EX_dms_e                   Dimethyl sulfide exchange
+EX_dmso_e                  Dimethyl sulfoxide exchange
+EX_dopa_e                  Dopamine exchange
+EX_doxrbcn_e               Doxorubicin exchange
+EX_dtmp_e                  DTMP exchange
+EX_dump_e                  DUMP exchange
+EX_duri_e                  Deoxyuridine exchange
+EX_eca4colipa_e            (enterobacterial common antigen)x4 core oligosaccharide lipid A exchange
+EX_enlipa_e                Phosphoethanolamine KDO(2)-lipid (A) exchange
+EX_enter_e                 Enterochelin exchange
+EX_etha_e                  Ethanolamine exchange
+EX_ethso3_e                Ethanesulfonate exchange
+EX_etoh_e                  Ethanol exchange
+EX_f6p_e                   D-fructose 6-phosphate exchange
+EX_fald_e                  Formaldehyde exchange
+EX_fe2_e                   Fe2+ exchange
+EX_fe3_e                   Fe3+ exchange
+EX_fe3dcit_e               Fe(III)dicitrate exchange
+EX_fe3dhbzs_e              Ferric 2,3-dihydroxybenzoylserine exchange
+EX_fe3hox_e                Fe(III)hydroxamate exchange
+EX_fe3hox_un_e             Fe(III)hydoxamate, unloaded exchange
+EX_fecrm_e                 Ferrichrome exchange
+EX_fecrm_un_e              Ferrichrome minus Fe(III) exchange
+EX_feenter_e               Fe-enterobactin exchange
+EX_feoxam_e                Ferroxamine exchange
+EX_feoxam_un_e             Ferroxamine minus Fe(3) exchange
+EX_for_e                   Formate exchange
+EX_fru_e                   D-Fructose exchange
+EX_frulys_e                Fructoselysine exchange
+EX_fruur_e                 D-Fructuronate exchange
+EX_fuc__L_e                L-Fucose exchange
+EX_fum_e                   Fumarate exchange
+EX_fusa_e                  Fusidic acid exchange
+EX_g1p_e                   D-Glucose 1-phosphate exchange
+EX_g3pc_e                  Sn-Glycero-3-phosphocholine exchange
+EX_g3pe_e                  Sn-Glycero-3-phosphoethanolamine exchange
+EX_g3pg_e                  Glycerophosphoglycerol exchange
+EX_g3pi_e                  Sn-Glycero-3-phospho-1-inositol exchange
+EX_g3ps_e                  Glycerophosphoserine exchange
+EX_g6p_e                   D-Glucose 6-phosphate exchange
+EX_gal1p_e                 Alpha-D-Galactose 1-phosphate exchange
+EX_gal_bD_e                Beta D-Galactose exchange
+EX_gal_e                   D-Galactose exchange
+EX_galct__D_e              D-Galactarate exchange
+EX_galctn__D_e             D-Galactonate exchange
+EX_galctn__L_e             L-Galactonate exchange
+EX_galt_e                  Galactitol exchange
+EX_galur_e                 D-Galacturonate exchange
+EX_gam6p_e                 D-Glucosamine 6-phosphate exchange
+EX_gam_e                   D-Glucosamine exchange
+EX_gbbtn_e                 Gamma-butyrobetaine exchange
+EX_gdp_e                   GDP exchange
+EX_glc__D_e                D-Glucose exchange
+EX_glcn_e                  D-Gluconate exchange
+EX_glcr_e                  D-Glucarate exchange
+EX_glcur1p_e               D-Glucuronate 1-phosphate exchange
+EX_glcur_e                 D-Glucuronate exchange
+EX_gln__L_e                L-Glutamine exchange
+EX_glu__L_e                L-Glutamate exchange
+EX_gly_e                   Glycine exchange
+EX_glyald_e                D-Glyceraldehyde exchange
+EX_glyb_e                  Glycine betaine exchange
+EX_glyc2p_e                Glycerol 2-phosphate exchange
+EX_glyc3p_e                Glycerol 3-phosphate exchange
+EX_glyc__R_e               (R)-Glycerate exchange
+EX_glyc_e                  Glycerol exchange
+EX_glyclt_e                Glycolate exchange
+EX_gmp_e                   GMP exchange
+EX_gsn_e                   Guanosine exchange
+EX_gthox_e                 Oxidized glutathione exchange
+EX_gthrd_e                 Reduced glutathione exchange
+EX_gtp_e                   GTP exchange
+EX_gua_e                   Guanine exchange
+EX_h2_e                    H2 exchange
+EX_h2o2_e                  Hydrogen peroxide exchange
+EX_h2o_e                   H2O exchange
+EX_h2s_e                   Hydrogen sulfide exchange
+EX_h_e                     H+ exchange
+EX_hacolipa_e              Hepta-acylated core oligosaccharide lipid A (E. coli) exchange
+EX_halipa_e                Hepta-acylated KDO(2)-lipid (A) exchange
+EX_hdca_e                  Hexadecanoate (n-C16:0) exchange
+EX_hdcea_e                 Hexadecenoate (n-C16:1) exchange
+EX_hg2_e                   Hg2+ exchange
+EX_his__L_e                L-Histidine exchange
+EX_hom__L_e                L-Homoserine exchange
+EX_hxa_e                   Hexanoate (n-C6:0) exchange
+EX_hxan_e                  Hypoxanthine exchange
+EX_idon__L_e               L-Idonate exchange
+EX_ile__L_e                L-Isoleucine exchange
+EX_imp_e                   IMP exchange
+EX_indole_e                Indole exchange
+EX_inost_e                 Myo-Inositol exchange
+EX_ins_e                   Inosine exchange
+EX_isetac_e                Isethionic acid exchange
+EX_k_e                     K+ exchange
+EX_kdo2lipid4_e            KDO(2)-lipid IV(A) exchange
+EX_lac__D_e                D-lactate exchange
+EX_lac__L_e                L-Lactate exchange
+EX_lcts_e                  Lactose exchange
+EX_leu__L_e                L-Leucine exchange
+EX_lipa_cold_e             Cold adapted KDO(2)-lipid (A) exchange
+EX_lipa_e                  KDO(2)-lipid (A) exchange
+EX_lipoate_e               Lipoate exchange
+EX_lys__L_e                L-Lysine exchange
+EX_lyx__L_e                L-Lyxose exchange
+EX_mal__D_e                D-Malate exchange
+EX_mal__L_e                L-Malate exchange
+EX_malt_e                  Maltose exchange
+EX_malthx_e                Maltohexaose exchange
+EX_maltpt_e                Maltopentaose exchange
+EX_malttr_e                Maltotriose exchange
+EX_maltttr_e               Maltotetraose exchange
+EX_man6p_e                 D-Mannose 6-phosphate exchange
+EX_man_e                   D-Mannose exchange
+EX_manglyc_e               2(alpha-D-Mannosyl)-D-glycerate exchange
+EX_melib_e                 Melibiose exchange
+EX_meoh_e                  Methanol exchange
+EX_met__D_e                D-Methionine exchange
+EX_met__L_e                L-Methionine exchange
+EX_metsox_R__L_e           L-methionine-R-sulfoxide exchange
+EX_metsox_S__L_e           L-Methionine S-oxide exchange
+EX_mg2_e                   Mg exchange
+EX_mincyc_e                Minocycline exchange
+EX_minohp_e                Myo-Inositol hexakisphosphate exchange
+EX_mmet_e                  S-Methyl-L-methionine exchange
+EX_mn2_e                   Mn2+ exchange
+EX_mnl_e                   D-Mannitol exchange
+EX_mobd_e                  Molybdate exchange
+EX_mso3_e                  Methanesulfonate exchange
+EX_n2o_e                   Nitrous oxide exchange
+EX_na1_e                   Sodium exchange
+EX_nac_e                   Nicotinate exchange
+EX_nh4_e                   Ammonia exchange
+EX_ni2_e                   Ni2+ exchange
+EX_nmn_e                   NMN exchange
+EX_no2_e                   Nitrite exchange
+EX_no3_e                   Nitrate exchange
+EX_no_e                    Nitric oxide exchange
+EX_novbcn_e                Novobiocin exchange
+EX_o16a4colipa_e           (O16 antigen)x4 core oligosaccharide lipid A exchange
+EX_o2_e                    O2 exchange
+EX_o2s_e                   Superoxide anion exchange
+EX_ocdca_e                 Octadecanoate (n-C18:0) exchange
+EX_ocdcea_e                Octadecenoate (n-C18:1) exchange
+EX_octa_e                  Octanoate (n-C8:0) exchange
+EX_orn_e                   Ornithine exchange
+EX_orot_e                  Orotate exchange
+EX_pacald_e                Phenylacetaldehyde exchange
+EX_peamn_e                 Phenethylamine exchange
+EX_phe__L_e                L-Phenylalanine exchange
+EX_pheme_e                 Protoheme exchange
+EX_pi_e                    Phosphate exchange
+EX_pnto__R_e               (R)-Pantothenate exchange
+EX_ppa_e                   Propionate exchange
+EX_ppal_e                  Propanal exchange
+EX_pppn_e                  Phenylpropanoate exchange
+EX_ppt_e                   Phosphonate exchange
+EX_pro__L_e                L-Proline exchange
+EX_progly_e                L-Prolinylglycine exchange
+EX_psclys_e                Psicoselysine exchange
+EX_pser__L_e               O-Phospho-L-serine exchange
+EX_ptrc_e                  Putrescine exchange
+EX_pydam_e                 Pyridoxamine exchange
+EX_pydx_e                  Pyridoxal exchange
+EX_pydxn_e                 Pyridoxine exchange
+EX_pyr_e                   Pyruvate exchange
+EX_quin_e                  Quinate exchange
+EX_r5p_e                   Alpha-D-Ribose 5-phosphate exchange
+EX_rfamp_e                 Rifampin exchange
+EX_rib__D_e                D-Ribose exchange
+EX_rmn_e                   L-Rhamnose exchange
+EX_sbt__D_e                D-Sorbitol exchange
+EX_sel_e                   Selenate exchange
+EX_ser__D_e                D-Serine exchange
+EX_ser__L_e                L-Serine exchange
+EX_skm_e                   Shikimate exchange
+EX_slnt_e                  Selenite exchange
+EX_so2_e                   Sulfur dioxide exchange
+EX_so3_e                   Sulfite exchange
+EX_so4_e                   Sulfate exchange
+EX_spmd_e                  Spermidine exchange
+EX_succ_e                  Succinate exchange
+EX_sucr_e                  Sucrose exchange
+EX_sulfac_e                Sulfoacetate exchange
+EX_tartr__D_e              D-tartrate exchange
+EX_tartr__L_e              L-tartrate exchange
+EX_taur_e                  Taurine exchange
+EX_tcynt_e                 Thiocyanate exchange
+EX_thm_e                   Thiamin exchange
+EX_thr__L_e                L-Threonine exchange
+EX_thrp_e                  L-Threonine O-3-phosphate exchange
+EX_thym_e                  Thymine exchange
+EX_thymd_e                 Thymidine exchange
+EX_tma_e                   Trimethylamine exchange
+EX_tmao_e                  Trimethylamine N-oxide exchange
+EX_tre_e                   Trehalose exchange
+EX_trp__L_e                L-Tryptophan exchange
+EX_tsul_e                  Thiosulfate exchange
+EX_ttdca_e                 Tetradecanoate (n-C14:0) exchange
+EX_ttdcea_e                Tetradecenoate (n-C14:1) exchange
+EX_ttrcyc_e                Tetracycline exchange
+EX_tungs_e                 Tungstate exchange
+EX_tym_e                   Tyramine exchange
+EX_tyr__L_e                L-Tyrosine exchange
+EX_tyrp_e                  Phosphotyrosine exchange
+EX_uacgam_e                UDP-N-acetyl-D-glucosamine exchange
+EX_udpacgal_e              UDP-N-acetyl-D-galactosamine exchange
+EX_udpg_e                  UDPglucose exchange
+EX_udpgal_e                UDPgalactose exchange
+EX_udpglcur_e              UDP-D-glucuronate exchange
+EX_ump_e                   UMP exchange
+EX_ura_e                   Uracil exchange
+EX_urea_e                  Urea exchange
+EX_uri_e                   Uridine exchange
+EX_val__L_e                L-Valine exchange
+EX_xan_e                   Xanthine exchange
+EX_xmp_e                   Xanthosine 5'-phosphate exchange
+EX_xtsn_e                  Xanthosine exchange
+EX_xyl__D_e                D-Xylose exchange
+EX_xylu__L_e               L-Xylulose exchange
+EX_zn2_e                   Zinc exchange
